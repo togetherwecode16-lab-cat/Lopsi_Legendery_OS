@@ -1,10 +1,15 @@
-# News
-The new version has been delayed again as the UI keeps breaking
+# Lopsi Legendery OS
 
-# Status
-Lopsi Legendary OS's pre-beta version is built and is being uploaded
+This is the public project repository for news and documentation. Operating
+system source lives in a separate private repository and is not included here.
 
-# How to install Lopsi Legendary OS\
-Go to releases and download the tty iso OR directly open
-https://github.com/togetherwecode16-lab/Lopsi_Legendery_OS_Github/releases/download/LatestRelease/lopsi-legendery-os.img
-Then flash it to an internal or external drive and boot from it.
+## New upstream Linux build
+
+The first development target is a Linux LTS kernel booting a small Lopsi
+userspace in an ARM64 virtual machine. The desktop, desktop manager, Settings,
+and Text Pad are planned; this build is not ready to install on physical hardware.
+
+## Older releases
+
+[Legacy downloads](https://github.com/togetherwecode16-lab/Lopsi_Legendery_OS_Github/releases)
+remain on the original project page. They are separate from the new kernel work.
